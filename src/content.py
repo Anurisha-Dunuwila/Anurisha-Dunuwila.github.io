@@ -50,6 +50,7 @@ PROFILE_LINKS = [
     ("google-scholar", "https://scholar.google.com/citations?user=0nOm_yEAAAAJ&hl=en", "Google Scholar"),
     ("orcid", "https://orcid.org/0009-0001-6702-175X", "ORCID"),
     ("researchgate", "https://www.researchgate.net/profile/Anurisha-Dunuwila", "ResearchGate"),
+    ("bi-youtube", "https://www.youtube.com/@AnurishaDunuwila", "YouTube"),
 ]
 
 # ------------------------------------------------------------------- about
@@ -846,7 +847,7 @@ VOLUNTEERING = [
 # The closing block of the page: name, email and location, then round buttons for these PROFILE_LINKS labels.
 CONTACT = {
     "location": "Blacksburg, Virginia, United States",
-    "links": ["Email", "Google Scholar", "ORCID", "LinkedIn", "GitHub", "ResearchGate"],
+    "links": ["Email", "Google Scholar", "ORCID", "LinkedIn", "GitHub", "ResearchGate", "YouTube"],
 }
 
 # ------------------------------------------------------ expertise & skills
